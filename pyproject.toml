@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "swiss-uid-register"
+version = "0.1.0"
+description = "Typed, dependency-free Python client for the Swiss UID register public web service (UID-PublicServices): search companies by name, look up a UID, validate CHE numbers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "devlo" }]
+keywords = ["switzerland", "uid", "che", "business-register", "company-data", "ide", "soap", "zefix"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://devlo.ch"
+Repository = "https://github.com/devlollc/swiss-uid-register"
+Issues = "https://github.com/devlollc/swiss-uid-register/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/swiss_uid_register"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
