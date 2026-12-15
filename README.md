@@ -1,5 +1,8 @@
 # swiss-uid-register
 
+<!-- mcp-name: io.github.devlollc/swiss-uid-register -->
+mcp-name: io.github.devlollc/swiss-uid-register
+
 Typed, dependency-free Python client for the Swiss **UID register** public web service (UID-PublicServices V5, Federal Statistical Office). No API key, no login.
 
 - Search Swiss companies by name.
@@ -22,6 +25,17 @@ pip install swiss-uid-register
 ```
 
 Python 3.9+, standard library only. Tests stub the network (`UidRegisterClient(transport=...)`).
+
+## MCP server
+
+The package ships a stdio [Model Context Protocol](https://modelcontextprotocol.io) server (standard library only, no extra dependency). Two read-only tools over the public UID register:
+
+- `search_swiss_company(name, max_results)`: fuzzy name search, returns candidates with score.
+- `get_swiss_company_by_uid(uid)`: validates the CHE check digit, then returns legal name, legal form code, address, canton, active flag, VAT registration.
+
+```json
+{"mcpServers": {"swiss-uid-register": {"command": "uvx", "args": ["swiss-uid-register"]}}}
+```
 
 ## Notes
 

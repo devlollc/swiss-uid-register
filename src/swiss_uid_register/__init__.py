@@ -4,4 +4,4 @@ from .models import Company
 from .uid import format_uid, is_valid_uid, parse_uid
 
 __all__ = ["Company", "UidRegisterClient", "UidRegisterError", "format_uid", "is_valid_uid", "parse_uid"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"

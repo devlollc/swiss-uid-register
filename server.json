@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.devlollc/swiss-uid-register",
+  "title": "Swiss UID Register",
+  "description": "Search Swiss companies by name or look up a UID (CHE) in the federal UID register. No API key.",
+  "repository": {"url": "https://github.com/devlollc/swiss-uid-register", "source": "github"},
+  "websiteUrl": "https://devlo.ch",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "swiss-uid-register",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {"type": "stdio"}
+    }
+  ]
+}
