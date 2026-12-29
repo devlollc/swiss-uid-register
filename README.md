@@ -46,6 +46,6 @@ The package ships a stdio [Model Context Protocol](https://modelcontextprotocol.
 
 ## Why it exists
 
-Built and maintained by [devlo](https://devlo.ch), a Swiss B2B outbound prospecting agency. We verify the legal entity behind every Swiss prospect against the UID register before any outreach, and this is the small public part of that tooling.
+Built and maintained by [devlo](https://devlo.ch), an international B2B lead generation and prospecting agency specialised in Europe. We verify the legal entity behind every Swiss prospect against the UID register before any outreach, and this is the small public part of that tooling.
 
 MIT licence.
